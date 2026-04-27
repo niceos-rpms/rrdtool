@@ -1,0 +1,143 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:oetiker:rrdtool-1.x:*:*:*:*:*:*:*:*",
+      "reason": "github oetiker/rrdtool-1.x"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:rrdtool:rrdtool:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "cairo-devel",
+      "freetype-devel",
+      "gcc-c++",
+      "gettext",
+      "groff",
+      "libpng-devel",
+      "libtool",
+      "libxml2-devel",
+      "lua",
+      "lua-devel",
+      "make",
+      "pango-devel",
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Pod::Html)",
+      "perl-devel",
+      "python3-devel",
+      "python3-setuptools",
+      "ruby",
+      "ruby-devel",
+      "sed",
+      "systemd-devel",
+      "systemd-rpm-macros",
+      "tcl-devel",
+      "zlib-devel"
+    ],
+    "Obsoletes": [
+      "perl-rrdtool < 1.9.0-1"
+    ],
+    "Provides": [
+      "perl-rrdtool = 1.9.0-1"
+    ],
+    "Requires": [
+      "cairo",
+      "dejavu-sans-mono-fonts",
+      "libpng",
+      "pango",
+      "pkgconfig",
+      "rrdtool = 1.9.0-1",
+      "tcl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/rrdtool@1.9.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "6e656bf5b4bceb959d9e39bb36eb022118634b2db017cfcdbbdffd678c8c520a",
+  "metadata_format": 2,
+  "package_dir": "rrdtool",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/rrdtool.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "rrdtool-1.9.0.tar.gz",
+        "gost12": "6fe0d21476b72135e7d8973c1871e7feb739e4b0b1ba57e6bd5a5865971b809f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "rrdtool-1.9.0.tar.gz",
+        "remote_url": "https://github.com/oetiker/rrdtool-1.x/releases/download/v1.9.0/rrdtool-1.9.0.tar.gz",
+        "sha256": "5e65385e51f4a7c4b42aa09566396c20e7e1a0a30c272d569ed029a81656e56b",
+        "size": 2972593,
+        "token": "https://github.com/oetiker/rrdtool-1.x/releases/download/v1.9.0/rrdtool-1.9.0.tar.gz",
+        "wanted": "rrdtool-1.9.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.9.0-1",
+    "gost12": "057f34052724094bffce9651adfea4dbbf0b17113e14cf451ca1c4a23452a1fc",
+    "license": "GPL-1.0-or-later AND GPL-2.0-or-later AND GPL-2.0-or-later WITH rrdtool-floss-exception-2.0 AND MIT AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-Source-Code AND Snprintf AND BSD-3-Clause AND GPL-2.0-only AND LicenseRef-Fedora-Public-Domain AND GTKBook",
+    "name_tag": "rrdtool",
+    "preprocessed_sha256": "f6774adb4546ad695526012857b910889460a02f386b490214aba4d7c1f979c5",
+    "release": "1",
+    "sha256": "ea30f948549b8bf9b9c0e73ab13b7b2dbff5a8acb0467941f241ef1cb8955813",
+    "summary": "Tool for working with RRD databases",
+    "url": "https://oss.oetiker.ch/rrdtool/",
+    "version": "1.9.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "oetiker/rrdtool-1.x"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "oss.oetiker.ch"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://oss.oetiker.ch/rrdtool/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later AND GPL-2.0-or-later AND GPL-2.0-or-later WITH rrdtool-floss-exception-2.0 AND MIT AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-Source-Code AND Snprintf AND BSD-3-Clause AND GPL-2.0-only AND LicenseRef-Fedora-Public-Domain AND GTKBook"
+          }
+        }
+      ],
+      "name": "rrdtool",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rrdtool"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.9.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ea30f948549b8bf9b9c0e73ab13b7b2dbff5a8acb0467941f241ef1cb8955813"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6e656bf5b4bceb959d9e39bb36eb022118634b2db017cfcdbbdffd678c8c520a"
+        }
+      ],
+      "purl": "pkg:rpm/rrdtool@1.9.0-1",
+      "type": "library",
+      "version": "1.9.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5e65385e51f4a7c4b42aa09566396c20e7e1a0a30c272d569ed029a81656e56b"
+        }
+      ],
+      "name": "rrdtool-1.9.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/oetiker/rrdtool-1.x/releases/download/v1.9.0/rrdtool-1.9.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rrdtool-1.9.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://oss.oetiker.ch/rrdtool/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later AND GPL-2.0-or-later AND GPL-2.0-or-later WITH rrdtool-floss-exception-2.0 AND MIT AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-Source-Code AND Snprintf AND BSD-3-Clause AND GPL-2.0-only AND LicenseRef-Fedora-Public-Domain AND GTKBook"
+          }
+        }
+      ],
+      "name": "rrdtool",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rrdtool"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.9.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ea30f948549b8bf9b9c0e73ab13b7b2dbff5a8acb0467941f241ef1cb8955813"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6e656bf5b4bceb959d9e39bb36eb022118634b2db017cfcdbbdffd678c8c520a"
+        }
+      ],
+      "purl": "pkg:rpm/rrdtool@1.9.0-1",
+      "type": "library",
+      "version": "1.9.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

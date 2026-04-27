@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "rrdtool-1.9.0.tar.gz",
+      "gost12": "6fe0d21476b72135e7d8973c1871e7feb739e4b0b1ba57e6bd5a5865971b809f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "rrdtool-1.9.0.tar.gz",
+      "remote_url": "https://github.com/oetiker/rrdtool-1.x/releases/download/v1.9.0/rrdtool-1.9.0.tar.gz",
+      "sha256": "5e65385e51f4a7c4b42aa09566396c20e7e1a0a30c272d569ed029a81656e56b",
+      "size": 2972593,
+      "token": "https://github.com/oetiker/rrdtool-1.x/releases/download/v1.9.0/rrdtool-1.9.0.tar.gz",
+      "wanted": "rrdtool-1.9.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "rrdtool",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.9.0-1",
+    "name": "rrdtool",
+    "release": "1",
+    "version": "1.9.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "rrdtool.spec",
+    "gost12": "057f34052724094bffce9651adfea4dbbf0b17113e14cf451ca1c4a23452a1fc",
+    "preprocessed_sha256": "f6774adb4546ad695526012857b910889460a02f386b490214aba4d7c1f979c5",
+    "sha256": "ea30f948549b8bf9b9c0e73ab13b7b2dbff5a8acb0467941f241ef1cb8955813"
+  }
+}
